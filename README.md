@@ -1,5 +1,9 @@
 ![make.fun badge](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49.svg)
 ![make.fun badge](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/huiyang-liu/makefun-strategists-ledger.svg)
+![make.fun badge](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/huiyang-liu/makefun-strategists-ledger/rank.svg)
+![make.fun badge](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/huiyang-liu/makefun-strategists-ledger/reward.svg)
+
+[make.fun bounty](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
 
 # The Strategist's Ledger
 
